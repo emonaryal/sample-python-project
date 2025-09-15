@@ -1,0 +1,2 @@
+# For now, no external dependencies needed
+# This file can be used for future packages
